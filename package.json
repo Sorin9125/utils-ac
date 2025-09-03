@@ -1,0 +1,34 @@
+{
+  "name": "@sorin9125/utils-ac",
+  "version": "1.0.0",
+  "description": "Basic crud functions for a training",
+  "keywords": [
+    "CRUD",
+    "function"
+  ],
+  "homepage": "https://gitlab.com/sorinmariusioan1/utils-ac#readme",
+  "bugs": {
+    "url": "https://gitlab.com/sorinmariusioan1/utils-ac/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://gitlab.com/sorinmariusioan1/utils-ac.git"
+  },
+  "license": "ISC",
+  "author": "Sorin Ioan",
+  "type": "commonjs",
+  "main": "./dist/utils.obf.js",
+  "types": "./dist/utils.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "mysql2": "^3.14.4",
+    "sequelize": "^6.37.7",
+    "typescript": "^5.9.2"
+  }
+}
