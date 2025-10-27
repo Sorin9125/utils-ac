@@ -4,6 +4,8 @@
  * @return
  * Daca operatia a mers, functia va returna 'succes!'
  * Daca operatia esueaza, functia va intoarce 'eroare!'
+ * @example
+ * await resetDatabase(bazaDeDate)
  */
 declare function resetDatabase(database: any): any;
 /**
@@ -13,6 +15,8 @@ declare function resetDatabase(database: any): any;
  * @return
  * Daca operatia a mers, functia va returna 'succes!'
  * Daca operatia esueaza, functia va intoarce 'eroare!'
+ * @example
+ * await createElement(tableInCareVreiSaInserezi, elemntulPeCareVreiSa-lInserezi)
  */
 declare function createElement(table: any, element: object): any;
 /**
@@ -22,6 +26,8 @@ declare function createElement(table: any, element: object): any;
  * @return
  * Daca operatia a mers, functia va return elementul cu id-ul mentionat
  * Daca operatia esueaza, funcia va intoarce 'eroare!'
+ * @example
+ * await getElementById(tabelaInCareVretiSaCautati, idElementDorit)
  */
 declare function getElementById(table: any, id: number): any;
 /**
@@ -30,6 +36,8 @@ declare function getElementById(table: any, id: number): any;
  * @return
  * Daca operatia a mers, functia va returna un vector cu toate elementele din tabela
  * Daca operatia esueaza, functia va intoarce 'eroare!'
+ * @example
+ * await getAllElements(tabelaDinCareVretiInformatii)
  */
 declare function getAllElements(table: any): any;
 /**
@@ -41,6 +49,8 @@ declare function getAllElements(table: any): any;
  * @return
  * Daca operatia a mers, functia va intoarce 'succes!'
  * Daca operatia esuaza, functia va intoarce 'eroare!'
+ * @example
+ * await updateElement(tabelaDinCareFaceParteObiectul, totObiectulCuProprietatileSchimbate, idElementCeVretiSa-lActualizati)
  */
 declare function updateElement(table: any, element: object, id: number): any;
 /**
@@ -48,6 +58,8 @@ declare function updateElement(table: any, element: object, id: number): any;
  * @return
  * Daca operatia a mers, functia va returna 'succes!'
  * Daca operatia esueaza, functia va intoarce 'eroare!'
+ * @example
+ * await deleteElement(tabelaDinCareFaceElementul, idElementPeCareVretiSa-lStergeti)
  */
 declare function deleteElement(table: any, id: number): any;
 declare const _default: {
